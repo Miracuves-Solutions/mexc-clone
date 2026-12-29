@@ -1,130 +1,50 @@
-# Mexc Clone — White-Label Cryptocurrency Exchange Platform by Miracuves
+# MEXC Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/mexc-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/mexc-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/mexc-clone/#features)
+MEXC clone script: a cryptocurrency exchange platform with spot and futures trading, listings, launchpad.
 
-**MXDemo** is a production-ready, white-label Mexc clone: a complete crypto-exchange platform with spot/futures, KYC/AML, and admin controls — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/mexc-clone/#demo)** · **[Solution page](https://miracuves.com/mexc-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 💰 **See it running before you talk to anyone.** Live trader app, web terminal, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/mexc-clone#demo). No sales call required.
+## Main features
 
----
+- Coin & Token Listings
+- Markets List & Quote Assets
+- Launchpad & Token Rounds
+- Order Handling on Spot Markets
+- Fee Settings for Each Pair
+- Chains, Wallets & Deposits
+- Exchange Provider Connection
+- Staking Pools
+- Futures & Forex Menus
+- P2P Trading With Escrow
+- KYC & Withdrawal Control
+- Apps, Referrals & Profit Pages
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Trader App | [mas.mimeld.com](https://mas.mimeld.com) | Spot, futures, wallet, orders — mobile trading |
-| 🌐 Web Terminal | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Pro-grade chart, order book, depth, trades |
-| 🛡️ Compliance Console | [Solution page → Demo](https://miracuves.com/mexc-clone#demo) | KYC/AML, transaction monitoring, SARs |
-| 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/mexc-clone#demo) | Pairs, liquidity, fees, security, analytics |
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $2,099 |
+| Web app with Android and iOS apps | $5,199 |
 
-Demo credentials for all environments: **[miracuves.com/mexc-clone → Demo section](https://miracuves.com/mexc-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/mexc-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Mexc Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most exchange scripts stop at "spot trading." This platform ships with the features that actually run a regulated trading *business*:
+The full list is in [what's included](https://miracuves.com/mexc-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/mexc-clone/#faq).
 
-- **Matching Engine Performance** — 1M+ orders/sec matching engine with deterministic latency — same architecture Binance and Coinbase use for pro tiers
-- **Multi-Jurisdiction Compliance** — jurisdiction-aware KYC (Fiat-to-Crypto-NO-KYC, Crypto-to-Crypto, EU MiCA, US MSB) with same codebase
-- **Layer-2 Native** — Arbitrum, Optimism, Polygon, Base integrated out of the box — including bridges and gas optimization
-- **Cold-Wallet Treasury** — 95%+ funds in cold storage with multi-sig withdrawals, hot-wallet auto-rebalancing, and real-time proof-of-reserves
-- **Copy-Trading & Bots** — native copy-trading marketplace, grid bots, DCA bots, and arbitrage bots — Binance's fastest-growing revenue line
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Trader:** spot trading · limit/market/stop orders · futures & margin · staking & earn · wallet · P2P · order book · advanced charts · API keys
+## About Miracuves
 
-**Compliance:** KYC/AML with ID + biometric · transaction monitoring · sanctions screening · SAR/CTF reporting · jurisdiction-aware controls
-
-**Admin:** pairs & liquidity · fee tiers · token listings · withdrawal approvals · security audits · analytics & reporting
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Trader App<br/>Flutter]
-    B[Web Terminal<br/>React]
-    W[Compliance Console]
-    AD[Admin Dashboard]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> ME[Matching Engine<br/>Go]
-    G --> DB[(PostgreSQL)]
-    ME --> CACHE[Redis<br/>Order Book]
-    G --> WALLET[Multi-Sig<br/>Cold Storage]
-    WALLET --> CHAIN[Multi-Chain<br/>BTC/ETH/...]
-```
-
-**Stack:** Node.js backend for low-latency · Go for matching engine · React for web · React Native / Flutter for apps · PostgreSQL for audit · TimescaleDB for trades · Redis for caching · 80+ fiat on-ramps via SEPA, ACH, SWIFT, UPI, IMPS, payment processors
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$6,999**, transparent on the [solution page](https://miracuves.com/mexc-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom crypto exchanges run $200k–$1.5M and 8–18 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for legal, compliance, and market-maker partnerships.
-
-## 📚 Resources
-
-- 📖 [Mexc Clone — Full Solution Page](https://miracuves.com/mexc-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Crypto Exchange Cost in 2026?](https://miracuves.com/mexc-clone#features) pricing breakdown & what's included
-- 📝 [Best Mexc Clone Script in 2026](https://miracuves.com/mexc-clone#features) features, pricing & launch guide
-- 🧠 [Matching Engine Architecture for Crypto Exchanges](https://miracuves.com/mexc-clone#features) 1M+ orders/sec, latency, fairness
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/mexc-clone#faq) every claim we make, verified
-- 💻 [Mexc Clone — Technical Stack](https://miracuves.com/mexc-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Mexc Clone — How It Works / User Flow](https://miracuves.com/mexc-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/mexc-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: mexc clone, mexc clone script, crypto exchange, cryptocurrency exchange, white label crypto, trading platform, spot futures, Flutter crypto app, Node.js exchange*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Mexc Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Cryptocurrency Exchange Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $6,999
-{SLUG}            mexc-clone
-{SOLUTION_URL}    https://miracuves.com/mexc-clone/
-{VERTICAL}        crypto_exchange
-
-See /tmp/verticals/crypto_exchange.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
